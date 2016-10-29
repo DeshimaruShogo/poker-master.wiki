@@ -13,6 +13,7 @@ function sayHi($name = "blue") {
 
 echo sayHi();
 echo $myname;
+?>
 ```
 
 これを実行させるとどうなるかというと、「hi! taguchi from php」と表示されてるのが分かるかと思います。

@@ -4,7 +4,7 @@
 例えば関数の中で「myname="php";」を定義して、「return"hi!myname="php";」を定義して、「return"hi!name from myname";」と書いたとしましょう。「phpさんから誰々さんへこんにちは」を返す関数を作りたくて、内側にmyname";」と書いたとしましょう。「phpさんから誰々さんへこんにちは」を返す関数を作りたくて、内側にmyname という変数を定義してみました。
 
 ```php
-index.php
+// index.php
 <?php
 
 function sayHi($name = "blue") {

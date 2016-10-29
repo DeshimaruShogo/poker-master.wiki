@@ -1,8 +1,9 @@
 # Welcome to the poker-master wiki!
 
-`今回は関数に関連するローカル変数というものを勉強しておきましょう。`
+今回は関数に関連するローカル変数というものを勉強しておきましょう。
 例えば関数の中で「myname="php";」を定義して、「return"hi!myname="php";」を定義して、「return"hi!name from myname";」と書いたとしましょう。「phpさんから誰々さんへこんにちは」を返す関数を作りたくて、内側にmyname";」と書いたとしましょう。「phpさんから誰々さんへこんにちは」を返す関数を作りたくて、内側にmyname という変数を定義してみました。
-index.php
+
+```index.php
 <?php
 
 function sayHi($name = "blue") {
@@ -12,6 +13,8 @@ function sayHi($name = "blue") {
 
 echo sayHi();
 echo $myname;
+```
+
 これを実行させるとどうなるかというと、「hi! taguchi from php」と表示されてるのが分かるかと思います。
 さり気なく導入しましたが、$myname がローカル変数になります。
 どういう意味かというと、「この関数のコードブロック内で定義された変数は、その中でしか有効じゃないよ」ということを理解しておくようにしてください。
